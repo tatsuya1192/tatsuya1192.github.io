@@ -1,0 +1,18 @@
+# ------------------------------------------------------------
+# GitHub Pages 設定
+# リポジトリ名を <ユーザー名>.github.io にすると URL は https://<ユーザー名>.github.io/
+# 別名のリポジトリ（例: homepage）なら baseurl: "/homepage" に変える
+# ------------------------------------------------------------
+title: Tatsuya Ikoma / 生駒竜也
+description: Graduate School of Mathematics, Kyushu University
+theme: jekyll-theme-dinky
+baseurl: ""          # 例: "/homepage"
+url: ""              # 例: "https://yourname.github.io"
+
+# 数式: $$ ... $$ を MathJax 用に変換（_includes/head-custom.html で読み込み）
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+
+exclude:
+  - README.md
